@@ -78,6 +78,11 @@
     }
     @media (min-width: 901px) { a.fab-f230 { display: none !important; } }
     body.menu-open a.fab-f230, body.f230-open a.fab-f230 { display: none !important; }
+    .nav a.nav-tmu, a.fab-tmu {
+      background: linear-gradient(90deg, #002B7F 0%, #002B7F 30%, #FCD116 42%, #FCD116 58%, #CE1126 70%, #CE1126 100%) !important;
+      color: #fff !important;
+      text-shadow: 0 1px 2px rgba(0,0,0,.55), 0 0 6px rgba(0,0,0,.35);
+    }
   </style>
   <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -126,9 +131,9 @@
       },
       {
         "@type": "SportsEvent",
-        "name": "Cupa Black Arrow X-Indoor – 10 ani de activitate",
-        "startDate": "2026-10-30",
-        "endDate": "2026-10-31",
+        "name": "Trofeul Micii Uniri – Ediția I",
+        "startDate": "2027-01-22",
+        "endDate": "2027-01-24",
         "eventStatus": "https://schema.org/EventScheduled",
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "location": {
@@ -142,18 +147,11 @@
           }
         },
         "image": [
-          "https://blackarrow.ro/images/event3.jpg"
+          "https://blackarrow.ro/images/event4.jpg"
         ],
-        "description": "Competiție aniversară și eveniment de solidaritate dedicat lui Ștefănuț, arcașul clubului aflat în recuperare. Participarea este gratuită.",
+        "description": "Prima ediție a Trofeului Micii Uniri, competiție de tir cu arcul indoor pentru toate tipurile de arc și categoriile de vârstă, organizată de ACS Black Arrow Belcești.",
         "organizer": {
           "@id": "https://blackarrow.ro/#club"
-        },
-        "offers": {
-          "@type": "Offer",
-          "url": "https://competitii.frta.ro/competitie/18/inscriere",
-          "price": "0",
-          "priceCurrency": "RON",
-          "availability": "https://schema.org/InStock"
         }
       }
     ]
@@ -170,7 +168,7 @@
         <img src="images/logo.png" alt="Logo ACS Black Arrow Belcești" draggable="false">
       </a>
       <nav class="nav">
-        <a href="https://competitii.frta.ro/competitie/18/rezultate/calificari" target="_blank" rel="noopener" class="nav-inscrieri"><span class="ni-text"><b>Rezultate Cupa Black Arrow</b></span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        <a href="#events" class="nav-inscrieri nav-tmu"><span class="ni-text"><b>Înscrieri Trofeul Micii Uniri</b></span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
         <a href="https://www.pentrustefanut.ro" target="_blank" rel="noopener" class="nav-stefanut"><span class="pulse-dot"></span>Povestea lui Ștefănuț</a>
         <a href="#about">Despre noi</a>
         <a href="#where">Unde</a>
@@ -248,29 +246,18 @@
         <h2>NOUTĂȚI ȘI REZULTATE</h2>
 
         <article class="event-feature">
-          <a class="feature-media" id="feature-media" href="https://arcasuphotography.wfolio.pro/disk/2026-10-31-cupa-black-arrow-x-indoor-1lrln5" target="_blank" rel="noopener" aria-label="Fotografii Cupa Black Arrow X-Indoor">
+          <div class="feature-media" id="feature-media">
             <div class="feature-glow"></div>
-            <div class="feature-frame" role="img" aria-label="Cupa Black Arrow X-Indoor">
-              <div class="feature-image" style="background-image: url('images/event3.jpg');"></div>
+            <div class="feature-frame" role="img" aria-label="Trofeul Micii Uniri – Ediția I">
+              <div class="feature-image" style="background-image: url('images/event4.jpg');"></div>
               <span class="feature-shine"></span>
-              <span class="gallery-dim" aria-hidden="true"></span>
-              <span class="gallery-tag" aria-hidden="true">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5A2.5 2.5 0 0 1 5.5 6h1.8l1.5-2h6.4l1.5 2h1.8A2.5 2.5 0 0 1 21 8.5v9a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5z"/><circle cx="12" cy="13" r="3.6"/></svg>
-                <span>Galerie foto</span>
-                <svg class="gt-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>
-              </span>
             </div>
-          </a>
+          </div>
           <div class="feature-body">
-            <span class="feature-kicker">Eveniment aniversar · 10 ani de activitate</span>
-            <div class="feature-date">30–31 OCT 2026</div>
-            <h3>Cupa Black Arrow X-Indoor</h3>
-            <p>Zece ani de muncă, sărbătoriți la țintă. Între 30 și 31 octombrie, 53 de sportivi din 13 cluburi și 7 județe au fost oaspeții noștri la Belcești. Competiția a fost dedicată lui Ștefănuț Florescu, arcașul nostru de 18 ani aflat în recuperare. Mulțumim din suflet tuturor celor care l-au sprijinit. Ne revedem la ediția următoare!</p>
-            <p class="feature-tagline">Să tragem împreună pentru Ștefănuț!</p>
-            <div class="feature-actions">
-              <a href="https://competitii.frta.ro/competitie/18/rezultate/calificari" target="_blank" rel="noopener" class="btn btn-light btn-pulse-light">Rezultate</a>
-              <a href="https://www.pentrustefanut.ro" target="_blank" rel="noopener" class="btn btn-outline">Donează pentru Ștefănuț</a>
-            </div>
+            <span class="feature-kicker">Ediția I · Competiție indoor</span>
+            <div class="feature-date">22–24 IAN 2027</div>
+            <h3>Trofeul Micii Uniri</h3>
+            <p>Deschidem anul 2027 la țintă. Între 22 și 24 ianuarie, Belcești găzduiește prima ediție a Trofeului Micii Uniri, competiție de tir cu arcul indoor pentru toate tipurile de arc și categoriile de vârstă, în sala Liceului Tehnologic „Victor Mihăilescu Craiu”. Detaliile despre înscriere vin în curând.</p>
           </div>
         </article>
 
@@ -280,6 +267,24 @@
           <h4 class="year-num">2026</h4>
           <div class="results-list">
             <details class="result-row has-thumb always-open" open>
+              <summary>
+                <span class="result-thumb"><img src="images/rez-cupa-black-arrow-2026.jpg" alt="" loading="lazy" decoding="async" draggable="false" onerror="this.remove()"></span>
+                <span class="result-date">30–31 OCT 2026</span>
+                <span class="result-name">Cupa Black Arrow X-Indoor — Belcești <small>Indoor, ediție aniversară 10 ani, R/C/BB, toate categoriile de vârstă (m&amp;f)</small></span>
+                <span class="result-chips"><span class="chip">Locul 3 pe cluburi</span></span>
+                <span class="result-more"><span class="more-label">Vezi rezultatele</span><span class="more-icon" aria-hidden="true"></span></span>
+              </summary>
+              <div class="result-detail">
+                <div class="result-photo" data-photo="images/rez-cupa-black-arrow-2026.jpg" role="img" aria-label="Cupa Black Arrow X-Indoor — Belcești, 30–31 oct 2026"><span class="photo-layer"></span></div>
+                <dl>
+                  <dt>Clasament pe Cluburi</dt><dd>LOCUL III</dd>
+                  <dt>LOCUL I</dt><dd>Buruiană Ianis (BBU15M) · Biliuță Iulia (CU18W) · Galben Carla (RU15W)</dd>
+                  <dt>LOCUL II</dt><dd>Ciocan Bianca (CU18W)</dd>
+                  <dt>LOCUL III</dt><dd>Didică Măriuca (CU18W)</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="result-row has-thumb">
               <summary>
                 <span class="result-thumb"><img src="images/event1.jpg" alt="" loading="lazy" decoding="async" draggable="false" onerror="this.remove()"></span>
                 <span class="result-date">18–20 SEP 2026</span>
@@ -749,8 +754,8 @@
     </div>
   </footer>
 
-  <a href="https://competitii.frta.ro/competitie/18/rezultate/calificari" target="_blank" rel="noopener" class="fab-inscrieri" id="fab-inscrieri" aria-label="Rezultate Cupa Black Arrow">
-    <span class="fab-text">Rezultate Cupa Black Arrow</span>
+  <a href="#events" class="fab-inscrieri fab-tmu" id="fab-inscrieri" aria-label="Înscrieri Trofeul Micii Uniri">
+    <span class="fab-text">Înscrieri Trofeul Micii Uniri</span>
     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
   </a>
 
