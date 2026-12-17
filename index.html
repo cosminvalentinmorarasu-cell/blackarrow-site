@@ -86,6 +86,24 @@
       }
       .gallery-tag.result-gallery:hover .gt-arrow, .gallery-tag.result-gallery:focus-visible .gt-arrow { transform: translate(3px, -3px); }
     }
+    #inv-overlay {
+      display: none; position: fixed; inset: 0; z-index: 10000;
+      background: rgba(5,7,12,.82); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+      align-items: center; justify-content: center; padding: 24px;
+    }
+    #inv-overlay.open { display: flex; }
+    #inv-container {
+      position: relative; width: min(960px, 100%); height: min(92vh, 1200px);
+      background: #fff; border-radius: 14px; overflow: hidden;
+      box-shadow: 0 20px 60px rgba(0,0,0,.5);
+    }
+    #inv-container iframe { width: 100%; height: 100%; border: 0; display: block; }
+    #inv-overlay .inv-x {
+      position: absolute; top: 10px; right: 10px; z-index: 2;
+      width: 40px; height: 40px; border-radius: 50%; border: 0; cursor: pointer;
+      background: #0b0e14; color: #fff; font-size: 26px; line-height: 40px; text-align: center;
+    }
+    body.inv-open { overflow: hidden; }
     .nav a.nav-tmu, a.fab-tmu {
       background: linear-gradient(90deg, #002B7F 0%, #002B7F 30%, #FCD116 42%, #FCD116 58%, #CE1126 70%, #CE1126 100%) !important;
       color: #fff !important;
@@ -787,6 +805,34 @@
         f.style.setProperty('--f230-bottom', (window.innerHeight - b.top + 10) + 'px');
       }
       pos(); window.addEventListener('resize', pos); window.addEventListener('scroll', pos, { passive: true });
+    })();
+  </script>
+
+  <div id="inv-overlay" role="dialog" aria-modal="true" aria-label="Invitație Trofeul Micii Uniri">
+    <div id="inv-container">
+      <button type="button" class="inv-x" aria-label="Închide">&times;</button>
+      <iframe title="Invitație Trofeul Micii Uniri"></iframe>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var link = document.getElementById('feature-media');
+      var ov = document.getElementById('inv-overlay');
+      if (!link || !ov) return;
+      var ifr = ov.querySelector('iframe');
+      var mqDesk = window.matchMedia('(min-width: 901px)');
+      function close() { ov.classList.remove('open'); document.body.classList.remove('inv-open'); }
+      link.addEventListener('click', function (e) {
+        if (!mqDesk.matches) return;
+        e.preventDefault();
+        if (!ifr.getAttribute('src')) ifr.setAttribute('src', link.getAttribute('href'));
+        ov.classList.add('open');
+        document.body.classList.add('inv-open');
+        ov.querySelector('.inv-x').focus({ preventScroll: true });
+      });
+      ov.querySelector('.inv-x').addEventListener('click', close);
+      ov.addEventListener('click', function (e) { if (e.target === ov) close(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
     })();
   </script>
 
