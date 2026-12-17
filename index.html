@@ -64,6 +64,12 @@
     @media (prefers-reduced-motion: reduce) {
       .gallery-dim, .gallery-tag, .gallery-tag .gt-arrow { transition: none; }
     }
+    .nav a.nav-f230 {
+      background: #193497 !important; color: #fff !important;
+      box-shadow: 0 4px 14px rgba(25,52,151,.35) !important;
+      animation: none !important; margin-left: 10px;
+    }
+    .nav a.nav-f230::before, .nav a.nav-f230::after { display: none !important; }
   </style>
   <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -162,7 +168,7 @@
         <a href="#where">Unde</a>
         <a href="#training">Antrenamente</a>
         <a href="#events">Noutăți și rezultate</a>
-        <a href="#form230" class="nav-inscrieri" style="background:#87CEEB;" onclick="deschideFormular(); return false;"><span class="ni-text"><b>Formular 230</b></span></a>
+        <a href="#form230" class="nav-inscrieri nav-f230" onclick="deschideFormular(); return false;"><span class="ni-text"><b>Formular 230</b></span></a>
         <a href="#contact">Contact</a>
       </nav>
       <button class="hamburger-btn" onclick="toggleMobileMenu()" aria-label="Meniu">
