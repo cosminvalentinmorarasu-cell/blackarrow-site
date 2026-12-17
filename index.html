@@ -71,8 +71,7 @@
     }
     .mobile-nav-overlay a.m-f230 { color: #193497 !important; }
     a.fab-f230 {
-      top: var(--f230-top, 84px) !important; left: 12px !important;
-      right: auto !important; bottom: auto !important;
+      bottom: var(--f230-bottom, 96px) !important; top: auto !important;
       background: #193497 !important; color: #fff !important;
       box-shadow: 0 4px 14px rgba(25,52,151,.35) !important;
       animation: none !important;
@@ -760,8 +759,13 @@
   </a>
   <script>
     (function () {
-      var h = document.querySelector('.header'), f = document.querySelector('.fab-f230');
-      function pos() { if (h && f) f.style.setProperty('--f230-top', Math.max(10, h.getBoundingClientRect().bottom + 10) + 'px'); }
+      var r = document.getElementById('fab-inscrieri'), f = document.querySelector('.fab-f230');
+      function pos() {
+        if (!r || !f) return;
+        var b = r.getBoundingClientRect();
+        if (!b.height) return;
+        f.style.setProperty('--f230-bottom', (window.innerHeight - b.top + 10) + 'px');
+      }
       pos(); window.addEventListener('resize', pos); window.addEventListener('scroll', pos, { passive: true });
     })();
   </script>
