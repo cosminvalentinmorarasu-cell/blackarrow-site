@@ -70,6 +70,15 @@
       animation: none !important; margin-left: 10px;
     }
     .mobile-nav-overlay a.m-f230 { color: #193497 !important; }
+    a.fab-f230 {
+      top: var(--f230-top, 84px) !important; left: 12px !important;
+      right: auto !important; bottom: auto !important;
+      background: #193497 !important; color: #fff !important;
+      box-shadow: 0 4px 14px rgba(25,52,151,.35) !important;
+      animation: none !important;
+    }
+    @media (min-width: 901px) { a.fab-f230 { display: none !important; } }
+    body.menu-open a.fab-f230, body.f230-open a.fab-f230 { display: none !important; }
   </style>
   <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -745,6 +754,17 @@
     <span class="fab-text">Rezultate Cupa Black Arrow</span>
     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
   </a>
+
+  <a href="#form230" class="fab-inscrieri fab-f230" aria-label="Formular 230" onclick="deschideFormular(); return false;">
+    <span class="fab-text">Formular 230</span>
+  </a>
+  <script>
+    (function () {
+      var h = document.querySelector('.header'), f = document.querySelector('.fab-f230');
+      function pos() { if (h && f) f.style.setProperty('--f230-top', Math.max(10, h.getBoundingClientRect().bottom + 10) + 'px'); }
+      pos(); window.addEventListener('resize', pos); window.addEventListener('scroll', pos, { passive: true });
+    })();
+  </script>
 
   <div id="f230-overlay">
     <div id="f230-container">
