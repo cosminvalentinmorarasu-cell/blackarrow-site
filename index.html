@@ -162,7 +162,7 @@
         <a href="#where">Unde</a>
         <a href="#training">Antrenamente</a>
         <a href="#events">Noutăți și rezultate</a>
-        <a href="#contact">Formular 230</a>
+        <a href="#form230" class="nav-inscrieri" onclick="deschideFormular(); return false;"><span class="ni-text"><b>Formular 230</b></span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
         <a href="#contact">Contact</a>
       </nav>
       <button class="hamburger-btn" onclick="toggleMobileMenu()" aria-label="Meniu">
@@ -180,7 +180,7 @@
     <a href="#where" onclick="toggleMobileMenu()">Unde</a>
     <a href="#training" onclick="toggleMobileMenu()">Antrenamente</a>
     <a href="#events" onclick="toggleMobileMenu()">Noutăți și rezultate</a>
-    <a href="#contact" onclick="toggleMobileMenu()">Formular 230</a>
+    <a href="#form230" onclick="toggleMobileMenu(); deschideFormular(); return false;">Formular 230</a>
     <a href="#contact" onclick="toggleMobileMenu()">Contact</a>
   </div>
 
@@ -758,7 +758,7 @@
   </div>
 
   <script>
-    var FORMULAR_230_ACTIV = false;
+    var FORMULAR_230_ACTIV = true;
 
     function deschideFormular() {
       if (FORMULAR_230_ACTIV) {
